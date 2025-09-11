@@ -1,0 +1,6 @@
+faiss-cpu                  # A fast search engine for vectors
+sentence-transformers      # Turn text into embeddings
+llama-cpp-python           # The brain that writes the final answers
+pypdf                      # Library to read PDF files and extract text page by page
+langdetect                 # Library to detect the language of input text.
+deep-translator            # Library that can translate text

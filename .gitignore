@@ -179,3 +179,18 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# === Project-specific ignores ===
+
+# Local models (too large for GitHub)
+models/
+
+# FAISS index and pickle files
+*.pkl
+*.index
+
+# Streamlit cache
+.streamlit/
+
+# Logs
+*.log
