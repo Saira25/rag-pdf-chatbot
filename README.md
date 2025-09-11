@@ -76,13 +76,21 @@ Upload a query and get responses interactively
 Project Structure
 rag-pdf-chatbot/
 │── app.py                 # Streamlit UI for chatbot
+
 │── rag_agent.py           # Terminal chatbot
+
 │── extract_and_chunk.py   # Preprocess PDFs → chunks + embeddings + FAISS index
+
 │── requirements.txt       # Dependencies list
+
 │── README.md              # Installation & usage guide
+
 │── docs/                  # Place your PDFs here
+
 │── models/                # Store downloaded models here
+
 │── chunks.pkl             # Saved text chunks (auto-generated)
+
 │── chunks.index           # FAISS index (auto-generated)
 
 ⚠️ Troubleshooting
