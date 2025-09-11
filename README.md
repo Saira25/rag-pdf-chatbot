@@ -6,6 +6,7 @@ A Retrieval-Augmented Generation (RAG) pipeline to chat with your own PDFs using
 
 Option A (Recommended): Clone using Git
 git clone https://github.com/Saira25/rag-pdf-chatbot.git
+
 cd rag-pdf-chatbot
 
 Option B: Download as ZIP
